@@ -12,7 +12,7 @@ I connected a DHT11 sensor to an Arduino and used a 16×2 LCD to display the tem
 
 A partner and I implemented 11 operations for a course, including addition, subtraction, multiplication, bitwise logic, shifts and rotates.
 
-**[TripMaxxing](https://tripmaxxing-three.vercel.app/)** · React and Python
+**TripMaxxing** · React and Python
 
 On a team of seven, I worked on external API integrations and the ranking logic that scores activities by traveler preferences, rating, cost, distance and weather.
 
